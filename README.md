@@ -35,6 +35,8 @@ Users can add, view, update, search, and delete student records. The system also
 
 1\. Clone the repository:
 
+&#x20;  git clone https://github.com/chhotukumarprasad777-dot/Student-Record-Management-System.git
+
 ## Screenshots
 
 ### Dashboard
@@ -45,7 +47,9 @@ Users can add, view, update, search, and delete student records. The system also
 
 ![Student List Page](screenshots/student-list.png)
 
-&#x20;  git clone https://github.com/chhotukumarprasad777-dot/Student-Record-Management-System.git
+### Login Page
+
+![Login Page](screenshots/login.png)
 
 2\. Open the project folder:
 
