@@ -2,7 +2,6 @@
 
 A web-based Student Record Management System built using Python, Django, and SQLite.
 
-
 ## Project Overview
 
 The Student Record Management System is a web-based application developed using Python, Django, and SQLite. It helps manage student records efficiently through a simple interface.
@@ -32,11 +31,13 @@ Users can add, view, update, search, and delete student records. The system also
 - **Version Control:** Git and GitHub
 - **Environment Management:** python-dotenv
 
+\## Installation
+
 ## Screenshots
 
-Screenshots of the application will be added here.
+### Dashboard
 
-\## Installation
+![Student Management Dashboard](screenshots/dashboard.png)
 
 1\. Clone the repository:
 
