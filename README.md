@@ -33,13 +33,17 @@ Users can add, view, update, search, and delete student records. The system also
 
 \## Installation
 
+1\. Clone the repository:
+
 ## Screenshots
 
 ### Dashboard
 
 ![Student Management Dashboard](screenshots/dashboard.png)
 
-1\. Clone the repository:
+### Student List
+
+![Student List Page](screenshots/student-list.png)
 
 &#x20;  git clone https://github.com/chhotukumarprasad777-dot/Student-Record-Management-System.git
 
