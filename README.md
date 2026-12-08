@@ -2,51 +2,45 @@
 
 A web-based Student Record Management System built using Python, Django, and SQLite.
 
-\## Features
 
-\- Student Registration
+## Project Overview
 
-\- View Student Records
+The Student Record Management System is a web-based application developed using Python, Django, and SQLite. It helps manage student records efficiently through a simple interface.
 
-\- Edit and Delete Student Records
+Users can add, view, update, search, and delete student records. The system also provides dashboard analytics, CSV export, and role-based access control.
 
-\- Search Students
+## Features
 
-\- Pagination
+- **Dashboard:** View total students and course statistics.
+- **Student Management:** Add, view, update, and delete student records.
+- **Search:** Find students using search functionality.
+- **Pagination:** Display student records across multiple pages.
+- **Student Details:** View individual student information.
+- **CSV Export:** Download student records as a CSV file.
+- **Authentication:** Secure login and logout functionality.
+- **Role-Based Permissions:** Control access for different user roles.
+- **Form Validation:** Validate student IDs, email addresses, phone numbers, and required fields.
+- **Django Admin:** Manage users, groups, and permissions.
 
-\- Student Detail Page
+## Technologies Used
 
-\- Dashboard Analytics
+- **Programming Language:** Python
+- **Backend Framework:** Django
+- **Database:** SQLite
+- **Frontend:** HTML, CSS, Bootstrap
+- **Authentication:** Django Authentication System
+- **Version Control:** Git and GitHub
+- **Environment Management:** python-dotenv
 
-\- CSV Export
+## Screenshots
 
-\- User Login and Logout
-
-\- Role-Based Permissions
-
-\- Form Validation
-
-\## Technologies Used
-
-\- Python
-
-\- Django
-
-\- SQLite
-
-\- HTML
-
-\- CSS
-
-\- Bootstrap
-
-\- Git and GitHub
+Screenshots of the application will be added here.
 
 \## Installation
 
 1\. Clone the repository:
 
-&#x20;  git clone YOUR\_GITHUB\_REPOSITORY\_URL
+&#x20;  git clone https://github.com/chhotukumarprasad777-dot/Student-Record-Management-System.git
 
 2\. Open the project folder:
 
